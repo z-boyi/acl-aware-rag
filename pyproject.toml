@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "httpx>=0.29.0",
+    "mlx-lm>=0.32.2 ; sys_platform == 'darwin'",
 ]
 
 [project.scripts]
