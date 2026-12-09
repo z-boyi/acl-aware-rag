@@ -1,0 +1,866 @@
+{
+  "summary": {
+    "name": "A",
+    "retriever": "bm25",
+    "questions": 50,
+    "recall@5": 0.82,
+    "mrr@10": 0.6885238095238095,
+    "ms_per_query": 2.2113550000358373
+  },
+  "rows": [
+    {
+      "id": "q001",
+      "question": "Which online whiteboard tool do product designers here use most for sketching?",
+      "gold": [
+        "company/culture/all-remote/collaboration-and-whiteboarding/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/all-remote/collaboration-and-whiteboarding/_index.md",
+        "company/culture/all-remote/collaboration-and-whiteboarding/_index.md",
+        "company/culture/all-remote/collaboration-and-whiteboarding/_index.md",
+        "company/culture/all-remote/collaboration-and-whiteboarding/_index.md",
+        "company/culture/all-remote/guide/design.md"
+      ]
+    },
+    {
+      "id": "q002",
+      "question": "My home is too noisy to work with my kids around. Will the company pay for a coworking space?",
+      "gold": [
+        "company/culture/all-remote/parenting.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/all-remote/parenting.md",
+        "company/culture/all-remote/parenting.md",
+        "company/culture/all-remote/remote-work-starter-guide.md",
+        "company/culture/all-remote/remote-benefits.md",
+        "finance/readmes/danielle-ritter.md"
+      ]
+    },
+    {
+      "id": "q003",
+      "question": "How often are the database office hours held?",
+      "gold": [
+        "engineering/development/database.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "security/ai/ato-program-plan.md",
+        "engineering/development/database.md",
+        "company/working-groups/database-scalability/read-mostly.md",
+        "security/ai/ato-program-plan.md",
+        "security/ai/ato-program-plan.md"
+      ]
+    },
+    {
+      "id": "q004",
+      "question": "Which programming language is the API fuzzing scanner mainly written in?",
+      "gold": [
+        "engineering/development/sec/security-platform/dependency-firewall/api-security.md",
+        "engineering/development/sec/security-platform/dependency-firewall/dynamic-analysis.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "engineering/development/sec/security-platform/dependency-firewall/api-security.md",
+        "engineering/development/sec/security-platform/dependency-firewall/dynamic-analysis.md",
+        "engineering/development/sec/secure/_index.md",
+        "engineering/development/sec/security-platform/dependency-firewall/dynamic-analysis.md",
+        "engineering/development/sec/security-platform/dependency-firewall/api-security.md"
+      ]
+    },
+    {
+      "id": "q005",
+      "question": "If an executive asks a team member resource group for a reverse AMA, how soon should the session happen?",
+      "gold": [
+        "communication/ask-me-anything.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "communication/ask-me-anything.md",
+        "communication/ask-me-anything.md",
+        "communication/ask-me-anything.md",
+        "company/gitlab-all-company-meetings.md",
+        "communication/ask-me-anything.md"
+      ]
+    },
+    {
+      "id": "q006",
+      "question": "How long had the CISO been using GitLab as a customer before joining?",
+      "gold": [
+        "security/readmes/chaim-mazal.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "security/readmes/chaim-mazal.md",
+        "communication/chat.md",
+        "security/corporate/automation/google-workspace/deprovisioning/_index.md",
+        "security/readmes/chaim-mazal.md",
+        "security/readmes/chaim-mazal.md"
+      ]
+    },
+    {
+      "id": "q007",
+      "question": "What time of day is best to book a meeting with Jim, the head of tax?",
+      "gold": [
+        "finance/readmes/james-gladen.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "finance/readmes/james-gladen.md",
+        "finance/readmes/james-gladen.md",
+        "company/offsite/_index.md",
+        "finance/readmes/james-gladen.md",
+        "company/culture/all-remote/non-linear-workday.md"
+      ]
+    },
+    {
+      "id": "q008",
+      "question": "My event vendor wants the contract signed today. Is that a good enough reason to fast-track procurement?",
+      "gold": [
+        "finance/procurement/field-marketing-events.md",
+        "finance/procurement/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "finance/procurement/field-marketing-events.md",
+        "finance/procurement/_index.md",
+        "finance/procurement/field-marketing-events.md",
+        "finance/procurement/_index.md",
+        "finance/procurement/_index.md"
+      ]
+    },
+    {
+      "id": "q009",
+      "question": "Which version of the customer subscription agreement is currently published?",
+      "gold": [
+        "legal/subscription-agreement/index.md"
+      ],
+      "rank": 4,
+      "recall@5": 1.0,
+      "rr": 0.25,
+      "top5": [
+        "legal/legacy/legacy-subscription-agreement-v7.md",
+        "legal/agile-planning-terms-v1.md",
+        "legal/legacy/legacy-subscription-agreement-v4.md",
+        "legal/subscription-agreement/index.md",
+        "legal/legacy/legacy-subscription-agreement-v7.md"
+      ]
+    },
+    {
+      "id": "q010",
+      "question": "Is there online tutoring for my kids as a company benefit, and for what ages?",
+      "gold": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "company/culture/all-remote/remote-work-starter-guide.md",
+        "total-rewards/benefits/parental-leave-toolkit.md",
+        "finance/readmes/danielle-ritter.md",
+        "company/culture/all-remote/parenting.md"
+      ]
+    },
+    {
+      "id": "q011",
+      "question": "What kind of vulnerabilities does the AI explain-and-fix feature work with?",
+      "gold": [
+        "engineering/development/sec/security-factory/vulnerability-management/ve_vr_setup.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "security/product-security/vulnerability-management/sla-exceptions.md",
+        "engineering/development/sec/security-factory/vulnerability-management/ve_vr_setup.md",
+        "security/product-security/vulnerability-management/development-and-code-review.md",
+        "engineering/development/sec/security-factory/vulnerability-management/_index.md",
+        "engineering/workflow/code-review.md"
+      ]
+    },
+    {
+      "id": "q012",
+      "question": "How many characters can an Okta group rule name have at most?",
+      "gold": [
+        "security/corporate/systems/okta/group/nomenclature/_index.md"
+      ],
+      "rank": 7,
+      "recall@5": 0.0,
+      "rr": 0.14285714285714285,
+      "top5": [
+        "security/corporate/systems/okta/group/managed/_index.md",
+        "security/corporate/systems/okta/group/rules_nomenclature/_index.md",
+        "engineering/development/sec/security-factory/secret-detection/rule-development-process.md",
+        "security/corporate/systems/okta/group/managed/_index.md",
+        "security/corporate/systems/okta/app/nomenclature/_index.md"
+      ]
+    },
+    {
+      "id": "q013",
+      "question": "How often did mentors and mentees meet in the finance mentoring program, and for how long?",
+      "gold": [
+        "finance/growth-and-development/mentorship.md"
+      ],
+      "rank": 6,
+      "recall@5": 0.0,
+      "rr": 0.16666666666666666,
+      "top5": [
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/mentorship-program.md",
+        "security/product-security/mentorship.md",
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/mentorship-program.md",
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/mentorship-program.md",
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/mentorship-program.md"
+      ]
+    },
+    {
+      "id": "q014",
+      "question": "Who signs off on changes to the career framework for product managers?",
+      "gold": [
+        "company/working-groups/product-career-development-framework.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/working-groups/product-career-development-framework.md",
+        "company/culture/all-remote/mental-health.md",
+        "total-rewards/compensation/_index.md",
+        "company/working-groups/product-career-development-framework.md",
+        "company/structure.md"
+      ]
+    },
+    {
+      "id": "q015",
+      "question": "How long should I expect onboarding to take when I join remotely?",
+      "gold": [
+        "company/culture/all-remote/onboarding.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/all-remote/onboarding.md",
+        "company/culture/all-remote/guide/people-operations.md",
+        "company/culture/all-remote/getting-started.md",
+        "company/culture/all-remote/being-a-great-remote-manager.md",
+        "company/culture/all-remote/being-a-great-remote-manager.md"
+      ]
+    },
+    {
+      "id": "q016",
+      "question": "Which cloud region is the production secret detection service hosted in?",
+      "gold": [
+        "engineering/development/sec/security-factory/secret-detection/runbooks/secret-detection-svc-faqs.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "engineering/development/sec/security-factory/secret-detection/runbooks/secret-detection-svc-faqs.md",
+        "engineering/development/sec/security-factory/secret-detection/runbooks/secret-detection-svc-faqs.md",
+        "engineering/development/sec/security-factory/secret-detection/runbooks/secret-detection-svc-faqs.md",
+        "engineering/development/sec/security-factory/secret-detection/runbooks/secret-detection-svc-monitoring.md",
+        "engineering/development/sec/security-factory/secret-detection/runbooks/secret-detection-svc-faqs.md"
+      ]
+    },
+    {
+      "id": "q017",
+      "question": "Do I need an executive sponsor to start a small group for one focused goal?",
+      "gold": [
+        "company/working-groups/task-groups/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/working-groups/task-groups/_index.md",
+        "company/culture/inclusion/tmrg-tmag/leaders/executive-sponsorship.md",
+        "company/culture/inclusion/tmrg-tmag/leaders/event-planning.md",
+        "company/culture/inclusion/tmrg-tmag/leaders/_index.md",
+        "company/offsite/_index.md"
+      ]
+    },
+    {
+      "id": "q018",
+      "question": "When I dismiss a security finding, how does it stay dismissed in later scans?",
+      "gold": [
+        "engineering/development/sec/security-factory/tech-docs/feedback.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "engineering/development/sec/security-factory/tech-docs/feedback.md",
+        "engineering/development/sec/security-factory/composition-analysis/_index.md",
+        "engineering/development/sec/security-factory/tech-docs/feedback.md",
+        "engineering/development/sec/security-factory/tech-docs/_index.md",
+        "security/product-security/vulnerability-management/lifecycle.md"
+      ]
+    },
+    {
+      "id": "q019",
+      "question": "What does the company expect remote work to do to salaries outside big cities?",
+      "gold": [
+        "company/culture/all-remote/remote-vision.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/all-remote/remote-vision.md",
+        "company/culture/all-remote/scaling.md",
+        "company/culture/all-remote/internship.md",
+        "company/culture/all-remote/informal-communication.md",
+        "company/culture/all-remote/remote-benefits.md"
+      ]
+    },
+    {
+      "id": "q020",
+      "question": "Who can approve an exception to the data classification rules for a particular kind of data?",
+      "gold": [
+        "security/policies_and_standards/data-classification-standard.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "people-group/acceptable-use-policy.md",
+        "security/policies_and_standards/data-classification-standard.md",
+        "security/controlled-document-procedure.md",
+        "security/security-assurance/security-risk/storm-program/critical-systems.md",
+        "security/security-and-technology-policies/software-development-lifecycle-policy.md"
+      ]
+    },
+    {
+      "id": "q021",
+      "question": "Can I call our product 'the best' in a customer presentation?",
+      "gold": [
+        "legal/external-materials-compliance-tips.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "legal/external-materials-compliance-tips.md",
+        "legal/customer-negotiations.md",
+        "communication/_index.md",
+        "engineering/workflow/_index.md",
+        "communication/_index.md"
+      ]
+    },
+    {
+      "id": "q022",
+      "question": "Can I still ask Product Security Engineering to take over maintenance of an internal security tool?",
+      "gold": [
+        "security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/_index.md",
+        "security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/_index.md",
+        "security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/_index.md",
+        "security/product-security/security-platforms-architecture/product-security-engineering/detailed-workflow.md",
+        "security/product-security/security-platforms-architecture/security-interlock/prodsec-to-product-workflow/_index.md"
+      ]
+    },
+    {
+      "id": "q023",
+      "question": "Does the red team need sign-off before launching a spontaneous attack on company systems?",
+      "gold": [
+        "security/security-operations/red-team/opportunistic-attacks/_index.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "security/security-operations/red-team/_index.md",
+        "security/security-operations/red-team/opportunistic-attacks/_index.md",
+        "security/security-operations/red-team/how-we-operate/_index.md",
+        "security/security-operations/red-team/how-we-operate/rules-of-engagement.md",
+        "security/security-operations/red-team/how-we-operate/rules-of-engagement.md"
+      ]
+    },
+    {
+      "id": "q024",
+      "question": "Which team owns the templates for employment contracts?",
+      "gold": [
+        "people-group/contracts-probation-periods.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "people-group/contracts-probation-periods.md",
+        "people-group/contracts-probation-periods.md",
+        "people-group/relocation.md",
+        "people-group/general-onboarding/_index.md",
+        "people-group/contracts-probation-periods.md"
+      ]
+    },
+    {
+      "id": "q025",
+      "question": "How can I get the company's California withholding exemption form?",
+      "gold": [
+        "finance/_index.md"
+      ],
+      "rank": null,
+      "recall@5": 0.0,
+      "rr": 0.0,
+      "top5": [
+        "finance/readmes/james-gladen.md",
+        "legal/legacy/legacy-psa-v1.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "total-rewards/stock-options.md",
+        "legal/privacy/employee-privacy-policy.md"
+      ]
+    },
+    {
+      "id": "q026",
+      "question": "What is the oldest macOS version I can use to encrypt a USB stick?",
+      "gold": [
+        "security/corporate/support/usb-encryption/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "security/corporate/support/usb-encryption/_index.md",
+        "security/corporate/support/usb-encryption/_index.md",
+        "security/corporate/support/usb-encryption/_index.md",
+        "security/corporate/support/usb-encryption/_index.md",
+        "security/password-guidelines.md"
+      ]
+    },
+    {
+      "id": "q027",
+      "question": "I'm building an AI feature. Which product security team should I reach out to?",
+      "gold": [
+        "security/product-security/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "security/product-security/_index.md",
+        "security/readmes/chaim-mazal.md",
+        "finance/readmes/jessica-ross.md",
+        "security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks.md",
+        "engineering/development/sec/security-platform/charter.md"
+      ]
+    },
+    {
+      "id": "q028",
+      "question": "What happens if a serious vulnerability comes in while I'm shadowing the AppSec team?",
+      "gold": [
+        "security/security-shadow-sec-eng-res.md"
+      ],
+      "rank": null,
+      "recall@5": 0.0,
+      "rr": 0.0,
+      "top5": [
+        "people-group/talent-assessment.md",
+        "engineering/development/sec/security-factory/code-scanning/_index.md",
+        "security/product-security/security-platforms-architecture/application-security/threat-modeling/_index.md",
+        "security/product-security/security-platforms-architecture/application-security/_index.md",
+        "security/product-security/security-platforms-architecture/application-security/threat-modeling/howto.md"
+      ]
+    },
+    {
+      "id": "q029",
+      "question": "Is it OK to work over hotel or cafe Wi-Fi when I'm on the road?",
+      "gold": [
+        "company/culture/all-remote/working-while-traveling.md"
+      ],
+      "rank": null,
+      "recall@5": 0.0,
+      "rr": 0.0,
+      "top5": [
+        "security/network-isolation.md",
+        "people-policies/_index.md",
+        "security/corporate/systems/vpn/setup/_index.md",
+        "security/corporate/systems/vpn/setup/_index.md",
+        "company/culture/all-remote/remote-vision.md"
+      ]
+    },
+    {
+      "id": "q030",
+      "question": "Who is supposed to drive my individual growth plan, me or my manager?",
+      "gold": [
+        "people-group/learning-and-development/career-development/igp-guide.md"
+      ],
+      "rank": null,
+      "recall@5": 0.0,
+      "rr": 0.0,
+      "top5": [
+        "people-group/learning-and-development/mentor/_index.md",
+        "finance/readmes/julie-malloy.md",
+        "people-group/talent-assessment.md",
+        "people-group/talent-assessment.md",
+        "finance/readmes/julie-malloy.md"
+      ]
+    },
+    {
+      "id": "q031",
+      "question": "When I request a new tool that will hold company data, how many impact questions do I have to answer?",
+      "gold": [
+        "security/security-assurance/security-risk/storm-program/business-impact-analysis.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "legal/esg/esg-training.md",
+        "security/security-assurance/security-risk/storm-program/business-impact-analysis.md",
+        "security/corporate/systems/backblaze/_index.md",
+        "company/culture/all-remote/guide/people-operations.md",
+        "communication/_index.md"
+      ]
+    },
+    {
+      "id": "q032",
+      "question": "What is the target time for code reviews on the abuse engineering team?",
+      "gold": [
+        "engineering/development/sec/security-platform/abuse-engineering/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "engineering/development/sec/security-platform/abuse-engineering/_index.md",
+        "engineering/workflow/code-review.md",
+        "engineering/workflow/code-review.md",
+        "engineering/development/sec/security-factory/code-scanning/_index.md",
+        "company/working-groups/maintainership.md"
+      ]
+    },
+    {
+      "id": "q033",
+      "question": "A security report I received looks bogus. Can I just close it?",
+      "gold": [
+        "security/engaging-with-security.md"
+      ],
+      "rank": null,
+      "recall@5": 0.0,
+      "rr": 0.0,
+      "top5": [
+        "security/product-security/security-platforms-architecture/application-security/runbooks/jihu-contribution-merge-monitor-reports.md",
+        "security/security-assurance/governance/phishing.md",
+        "security/product-security/psirt/runbooks/hackerone-process.md",
+        "legal/privacy/transparency-reports.md",
+        "engineering/workflow/code-review.md"
+      ]
+    },
+    {
+      "id": "q034",
+      "question": "When is the BootstrapVue removal effort now expected to wrap up?",
+      "gold": [
+        "company/working-groups/task-groups/bootstrap-vue-removal.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/working-groups/task-groups/bootstrap-vue-removal.md",
+        "company/working-groups/task-groups/bootstrap-vue-removal.md",
+        "company/working-groups/task-groups/bootstrap-vue-removal.md",
+        "company/working-groups/task-groups/bootstrap-vue-removal.md",
+        "company/working-groups/task-groups/bootstrap-vue-removal.md"
+      ]
+    },
+    {
+      "id": "q035",
+      "question": "How is the person who handles vulnerability management's weekly triage picked?",
+      "gold": [
+        "security/product-security/vulnerability-management/runbooks/weekly-triage.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "security/product-security/vulnerability-management/runbooks/_index.md",
+        "security/product-security/vulnerability-management/runbooks/weekly-triage.md",
+        "security/product-security/vulnerability-management/runbooks/weekly-triage.md",
+        "security/product-security/vulnerability-management/runbooks/weekly-triage.md",
+        "security/product-security/vulnerability-management/automation.md"
+      ]
+    },
+    {
+      "id": "q036",
+      "question": "How many people could take part in the women's agile career pilot?",
+      "gold": [
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/agile-career.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/agile-career.md",
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/agile-career.md",
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/agile-career.md",
+        "security/product-security/mentorship.md",
+        "company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/mentorship-program.md"
+      ]
+    },
+    {
+      "id": "q037",
+      "question": "Which Slack channel reaches the team that builds security policy enforcement?",
+      "gold": [
+        "engineering/development/sec/security-governance/policy-management/_index.md"
+      ],
+      "rank": null,
+      "recall@5": 0.0,
+      "rr": 0.0,
+      "top5": [
+        "security/security-assurance/security-compliance/policy-as-code.md",
+        "security/security-operations/sirt/sec-incident-response.md",
+        "legal/corporate-communications.md",
+        "security/security-assurance/governance/phishing.md",
+        "legal/privacy/_index.md"
+      ]
+    },
+    {
+      "id": "q038",
+      "question": "When are new remote employees most likely to feel lonely?",
+      "gold": [
+        "company/culture/all-remote/drawbacks.md",
+        "company/culture/all-remote/being-a-great-remote-manager.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/all-remote/drawbacks.md",
+        "company/culture/all-remote/being-a-great-remote-manager.md",
+        "company/culture/all-remote/mental-health.md",
+        "company/culture/all-remote/onboarding.md",
+        "company/culture/all-remote/stages.md"
+      ]
+    },
+    {
+      "id": "q039",
+      "question": "When does a vulnerability in a container image we ship count as fixed?",
+      "gold": [
+        "security/product-security/vulnerability-management/what-does-fixed-mean.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "security/product-security/vulnerability-management/what-does-fixed-mean.md",
+        "security/product-security/vulnerability-management/what-does-fixed-mean.md",
+        "security/product-security/vulnerability-management/runbooks/fixing-vulnerabilities.md",
+        "security/product-security/vulnerability-management/labels.md",
+        "security/product-security/vulnerability-management/lifecycle.md"
+      ]
+    },
+    {
+      "id": "q040",
+      "question": "If I ping the security incident team in Slack about something minor, how soon will they answer?",
+      "gold": [
+        "security/security-operations/sirt/engaging-security-on-call.md"
+      ],
+      "rank": 4,
+      "recall@5": 1.0,
+      "rr": 0.25,
+      "top5": [
+        "security/product-security/psirt/runbooks/working-with-sirt.md",
+        "security/product-security/psirt/runbooks/unintended-vuln-disclosure.md",
+        "security/security-operations/sirt/security-incident-communication-plan.md",
+        "security/security-operations/sirt/engaging-security-on-call.md",
+        "engineering/development/sec/oncall/faq.md"
+      ]
+    },
+    {
+      "id": "q041",
+      "question": "What's the preferred way to get a quick security review of my merge request?",
+      "gold": [
+        "security/product-security/security-platforms-architecture/application-security/secure-code-review/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "security/product-security/security-platforms-architecture/application-security/secure-code-review/_index.md",
+        "security/product-security/security-platforms-architecture/application-security/runbooks/jihu-contribution-merge-monitor-reports.md",
+        "finance/jihu-support/jihu-security-review-process.md",
+        "legal/readmes/joelfluss.md",
+        "security/product-security/security-platforms-architecture/application-security/metrics/key-performance-indicators.md"
+      ]
+    },
+    {
+      "id": "q042",
+      "question": "Who is the tech lead of the team that owns login and permission checks?",
+      "gold": [
+        "engineering/development/sec/security-platform/gate-core/_index.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "company/working-groups/third-party-data/_index.md",
+        "engineering/development/sec/security-platform/gate-core/_index.md",
+        "engineering/development/sec/security-platform/gate-infra/_index.md",
+        "engineering/development/sec/security-platform/_index.md",
+        "security/product-security/security-platforms-architecture/application-security/runbooks/review-process.md"
+      ]
+    },
+    {
+      "id": "q043",
+      "question": "What does the application security team call its five-part program for developers?",
+      "gold": [
+        "security/product-security/security-platforms-architecture/application-security/_index.md"
+      ],
+      "rank": 2,
+      "recall@5": 1.0,
+      "rr": 0.5,
+      "top5": [
+        "engineering/workflow/development-processes/infra-dev-escalation/process/index.md",
+        "security/product-security/security-platforms-architecture/application-security/_index.md",
+        "engineering/workflow/_index.md",
+        "security/product-security/security-platforms-architecture/application-security/runbooks/scw-engagement-plan.md",
+        "engineering/development/sec/security-factory/composition-analysis/_index.md"
+      ]
+    },
+    {
+      "id": "q044",
+      "question": "When does the FY27 performance check-in cycle start?",
+      "gold": [
+        "people-group/talent-assessment.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "people-group/talent-assessment.md",
+        "security/product-security/mentorship.md",
+        "people-group/talent-assessment.md",
+        "engineering/development/sec/security-factory/secret-detection/runbooks/secret-push-protection-monitoring.md",
+        "total-rewards/compensation/compensation-review-cycle/_index.md"
+      ]
+    },
+    {
+      "id": "q045",
+      "question": "How much did the pen tablet setup for remote whiteboarding cost?",
+      "gold": [
+        "company/culture/all-remote/collaboration-and-whiteboarding/setups.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/all-remote/collaboration-and-whiteboarding/setups.md",
+        "company/culture/all-remote/collaboration-and-whiteboarding/_index.md",
+        "company/culture/all-remote/collaboration-and-whiteboarding/setups.md",
+        "company/culture/all-remote/collaboration-and-whiteboarding/setups.md",
+        "company/culture/all-remote/phases-of-remote-adaptation.md"
+      ]
+    },
+    {
+      "id": "q046",
+      "question": "How much money could I save each year by unplugging electronics I'm not using?",
+      "gold": [
+        "legal/esg/team-member-sustainability-guide/_index.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "legal/esg/team-member-sustainability-guide/_index.md",
+        "finance/travel/sponsored.md",
+        "legal/readmes/joelfluss.md",
+        "people-group/learning-and-development/elevate-programs/elevate/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md"
+      ]
+    },
+    {
+      "id": "q047",
+      "question": "If I use a Linux laptop for work, how quickly must I install security updates?",
+      "gold": [
+        "security/corporate/systems/linux/_index.md",
+        "security/corporate/systems/linux/security/_index.md"
+      ],
+      "rank": 6,
+      "recall@5": 0.0,
+      "rr": 0.16666666666666666,
+      "top5": [
+        "security/corporate/systems/linux/setup/_index.md",
+        "people-group/acceptable-use-policy.md",
+        "security/corporate/systems/linux/setup/_index.md",
+        "security/corporate/systems/linux/setup/_index.md",
+        "security/corporate/systems/linux/setup/_index.md"
+      ]
+    },
+    {
+      "id": "q048",
+      "question": "Do I need a change management issue to update a security handbook page?",
+      "gold": [
+        "security/security-change-management-procedure.md"
+      ],
+      "rank": 4,
+      "recall@5": 1.0,
+      "rr": 0.25,
+      "top5": [
+        "security/product-security/vulnerability-management/development-and-code-review.md",
+        "security/product-security/psirt/runbooks/hackerone-process.md",
+        "engineering/development/sec/security-platform/charter.md",
+        "security/security-change-management-procedure.md",
+        "security/corporate/systems/okta/app/setup/_index.md"
+      ]
+    },
+    {
+      "id": "q049",
+      "question": "When was version 1 of the old reseller agreement retired?",
+      "gold": [
+        "legal/legacy/legacy-reseller-agreement-v1.md"
+      ],
+      "rank": 5,
+      "recall@5": 1.0,
+      "rr": 0.2,
+      "top5": [
+        "legal/reseller-flow-through.md",
+        "legal/reseller-flow-through.md",
+        "legal/reseller-flow-through.md",
+        "legal/reseller-agreement.md",
+        "legal/legacy/legacy-reseller-agreement-v1.md"
+      ]
+    },
+    {
+      "id": "q050",
+      "question": "Who is the executive sponsor of the group for team members of different generations?",
+      "gold": [
+        "company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding.md"
+      ],
+      "rank": 1,
+      "recall@5": 1.0,
+      "rr": 1.0,
+      "top5": [
+        "company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding.md",
+        "company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding.md",
+        "company/culture/inclusion/tmrg-tmag/_index.md",
+        "company/culture/inclusion/tmrg-tmag/leaders/executive-sponsorship.md",
+        "company/culture/inclusion/tmrg-tmag/_index.md"
+      ]
+    }
+  ]
+}
