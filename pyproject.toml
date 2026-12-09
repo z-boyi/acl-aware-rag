@@ -25,6 +25,7 @@ build-backend = "uv_build"
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
+    "rank-bm25>=0.2.2",
 ]
 
 [tool.pytest.ini_options]
